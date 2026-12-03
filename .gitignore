@@ -1,0 +1,16 @@
+# Runtime database & session files (auto-created & seeded on first run)
+database/sessions/
+database/*.sqlite
+database/*.sqlite-wal
+database/*.sqlite-shm
+uploads/
+
+# Environment & dependencies
+.env
+.env.*
+node_modules/
+vendor/
+dist/
+build/
+.next/
+*.zip
